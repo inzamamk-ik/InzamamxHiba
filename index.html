@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Inzamam &amp; Hiba · Wedding Invitation · 02 January 2027</title>
+  <meta name="description" content="With great pleasure we invite you to the wedding of Inzamam K & Fathima Hiba M T — Saturday, 02 January 2027, 10:30 am to 3:00 pm at Sun City Auditorium, Areekode." />
+  <meta name="theme-color" content="#FBF5EC" />
+
+  <!-- Link preview (WhatsApp / Instagram / Facebook). Change the domain if your URL is different. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Inzamam & Hiba — Wedding Invitation" />
+  <meta property="og:description" content="Saturday, 02 January 2027 · 10:30 am – 3:00 pm · Sun City Auditorium, Areekode" />
+  <meta property="og:image" content="https://inzamamxhiba.vercel.app/assets/img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://inzamamxhiba.vercel.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+  <link rel="preload" href="assets/fonts/pinyon.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="preload" as="image" href="assets/img/couple-sm.webp" media="(max-width: 700px)" />
+  <link rel="preload" as="image" href="assets/img/couple.webp" media="(min-width: 701px)" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="is-locked">
+
+  <!-- ============ OPENING GATE ============ -->
+  <div class="gate" id="gate" aria-hidden="false">
+    <div class="gate__door gate__door--l"><span class="gate__trim"></span></div>
+    <div class="gate__door gate__door--r"><span class="gate__trim"></span></div>
+    <div class="gate__center">
+      <p class="gate__bism" lang="ar" dir="rtl">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+      <p class="gate__kicker">You are cordially invited</p>
+      <p class="gate__names">Inzamam <span>&amp;</span> Hiba</p>
+      <button class="seal" id="openBtn" type="button" aria-label="Open the invitation">
+        <span class="seal__ring"></span>
+        <span class="seal__mono">I<em>&amp;</em>H</span>
+      </button>
+      <p class="gate__hint">Tap the seal to open</p>
+    </div>
+  </div>
+
+  <canvas class="fx" id="fx" aria-hidden="true"></canvas>
+  <canvas class="burst" id="burst" aria-hidden="true"></canvas>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <button class="music" id="musicBtn" type="button" aria-label="Play music" aria-pressed="false">
+    <span class="music__bars"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <audio id="bgm" src="assets/media/music.mp3" preload="none" loop></audio>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__text">
+        <p class="bism h-in" lang="ar" dir="rtl" style="--d:.1s">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+        <p class="kicker h-in" style="--d:.35s">Together for a new beginning</p>
+        <h1 class="hero__names">
+          <span class="script write" style="--d:.6s">Inzamam</span>
+          <span class="amp h-in" style="--d:1.3s">&amp;</span>
+          <span class="script write" style="--d:1.5s">Fathima Hiba</span>
+        </h1>
+        <div class="hero__date h-in" style="--d:2.1s">
+          <span>Saturday</span><i></i><span>02 · 01 · 2027</span><i></i><span>Areekode</span>
+        </div>
+        <a href="#invite" class="btn btn--ghost h-in" style="--d:2.4s">View Invitation</a>
+      </div>
+
+      <figure class="arch h-in" style="--d:.5s" aria-label="Illustration of Inzamam and Hiba holding hands">
+        <svg class="arch__line" viewBox="0 0 420 600" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M10 595 V215 C10 110 120 52 210 8 C300 52 410 110 410 215 V595" />
+          <path class="arch__inner" d="M26 595 V222 C26 124 130 70 210 28 C290 70 394 124 394 222 V595" />
+        </svg>
+        <div class="arch__window">
+          <div class="arch__sun" aria-hidden="true"></div>
+          <picture>
+            <source media="(max-width: 700px)" srcset="assets/img/couple-sm.webp" />
+            <img class="arch__couple" src="assets/img/couple.webp" width="1059" height="1485" alt="Inzamam and Hiba, seen from behind, holding hands in wedding attire" fetchpriority="high" />
+          </picture>
+        </div>
+        <img class="arch__sprig arch__sprig--tl sway" src="assets/img/sprig.webp" alt="" aria-hidden="true" />
+        <img class="arch__sprig arch__sprig--br sway" src="assets/img/sprig.webp" alt="" aria-hidden="true" />
+      </figure>
+
+      <a href="#invite" class="scrollcue" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ VERSE ============ -->
+    <section class="verse" aria-label="Quranic verse">
+      <p class="verse__ar reveal" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+      <p class="verse__en reveal">“And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy.”</p>
+      <p class="verse__ref reveal">— Qur’an 30:21 · Sahih International</p>
+    </section>
+
+    <!-- ============ INVITATION ============ -->
+    <section class="invite" id="invite">
+      <article class="card">
+        <img class="card__corner card__corner--tl" src="assets/img/corner.webp" alt="" aria-hidden="true" loading="lazy" />
+        <img class="card__corner card__corner--br" src="assets/img/corner.webp" alt="" aria-hidden="true" loading="lazy" />
+
+        <p class="lead reveal">Together with our family,</p>
+        <p class="parents reveal">Prof. K A Nazir &amp; Thahira T K</p>
+        <p class="place reveal">Cheerath H, Kuniyil, Areekode</p>
+
+        <div class="orn reveal" aria-hidden="true"><i></i><b></b><i></i></div>
+
+        <p class="lead reveal">With great pleasure we invite you to share in the happiness<br class="br-d" /> of the wedding ceremony of our son</p>
+
+        <h2 class="person reveal"><span class="script write-s">Inzamam K</span></h2>
+        <p class="grand reveal">Grand S/o K A Jabbar Master (lt), Ayishabeevi P K &amp;<br class="br-d" /> T K Veerasha Haji (lt), Safiya K C.</p>
+
+        <p class="with reveal"><i></i>WITH<i></i></p>
+
+        <h2 class="person reveal"><span class="script write-s">Fathima Hiba M T</span></h2>
+        <p class="parents reveal">D/o Hamza M T &amp; Raheena K</p>
+        <p class="place reveal">Mangarathodi H, Anakkayam</p>
+        <p class="grand reveal">Grand D/o Mangarathodi Ummer Haji (lt), Kunhipathumma A K (lt) &amp;<br class="br-d" /> Karumannil Muhammad Haji (lt), Fathima K (lt).</p>
+      </article>
+    </section>
+
+    <!-- ============ SAVE THE DATE ============ -->
+    <section class="date" id="date">
+      <p class="eyebrow reveal">Save the date</p>
+      <p class="on reveal">On Saturday</p>
+      <div class="dateRow reveal">
+        <span class="dateRow__side">January</span>
+        <span class="dateRow__day">02</span>
+        <span class="dateRow__side">2027</span>
+      </div>
+      <p class="hijri reveal">24 Rajab 1448</p>
+      <p class="time reveal">10:30 am &nbsp;to&nbsp; 3:00 pm</p>
+
+      <div class="count reveal" id="countdown" aria-live="polite">
+        <div class="count__cell"><b data-u="d">00</b><span>Days</span></div>
+        <div class="count__cell"><b data-u="h">00</b><span>Hours</span></div>
+        <div class="count__cell"><b data-u="m">00</b><span>Minutes</span></div>
+        <div class="count__cell"><b data-u="s">00</b><span>Seconds</span></div>
+      </div>
+      <p class="count__done" id="countDone" hidden>Alhamdulillah — the celebration is here.</p>
+
+      <div class="btnRow reveal">
+        <a class="btn" id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a>
+        <button class="btn btn--ghost" id="ics" type="button">Apple / Outlook (.ics)</button>
+      </div>
+    </section>
+
+    <!-- ============ FILM ============ -->
+    <section class="film" id="film">
+      <div class="film__text">
+        <p class="eyebrow reveal">The invitation</p>
+        <h2 class="title reveal">A little film, <em>for you</em></h2>
+        <p class="body reveal">Press play, turn the sound up, and share it with those you love.</p>
+      </div>
+      <div class="film__frame reveal">
+        <video id="filmVideo" src="assets/media/invitation.mp4" poster="assets/media/poster.jpg" playsinline preload="none" controls></video>
+        <button class="film__play" id="filmPlay" type="button" aria-label="Play the invitation film"><span></span></button>
+      </div>
+    </section>
+
+    <!-- ============ VENUE ============ -->
+    <section class="venue" id="venue">
+      <p class="eyebrow reveal">Venue</p>
+      <h2 class="venue__name reveal">Sun City Auditorium</h2>
+      <p class="venue__town reveal">Areekode · Malappuram · Kerala</p>
+      <div class="map reveal">
+        <div class="map__ph" id="mapPh"><span>Sun City Auditorium, Areekode<br/>Loading map…</span></div>
+        <iframe id="mapFrame" title="Map to Sun City Auditorium, Areekode" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div class="btnRow reveal">
+        <a class="btn" id="dirBtn" target="_blank" rel="noopener">Get Directions</a>
+        <a class="btn btn--ghost" id="mapBtn" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </section>
+
+    <!-- ============ BEST WISHES ============ -->
+    <section class="wishes" id="wishes">
+      <img class="wishes__sprig sway" src="assets/img/sprig.webp" alt="" aria-hidden="true" loading="lazy" />
+      <p class="eyebrow reveal">Awaiting your gracious presence</p>
+      <h2 class="title reveal">With love &amp; <em>best wishes</em> from</h2>
+      <ul class="kids">
+        <li class="kid" style="--i:0"><span class="kid__badge">Z</span><span class="kid__name">Zidu</span></li>
+        <li class="kid" style="--i:1"><span class="kid__badge">I</span><span class="kid__name">Ilu</span></li>
+        <li class="kid" style="--i:2"><span class="kid__badge">A</span><span class="kid__name">Ayisha</span></li>
+        <li class="kid" style="--i:3"><span class="kid__badge">A</span><span class="kid__name">Aizu</span></li>
+        <li class="kid" style="--i:4"><span class="kid__badge">A</span><span class="kid__name">Aadu</span></li>
+      </ul>
+      <p class="wishes__line reveal">Your presence and prayers are the greatest gift.</p>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="foot">
+      <div class="foot__mono">I<em>&amp;</em>H</div>
+      <p class="foot__names">Inzamam &amp; Hiba</p>
+      <p class="foot__date">02 · 01 · 2027</p>
+      <a class="btn btn--wa" id="shareBtn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Share on WhatsApp
+      </a>
+      <p class="foot__tag">#InzamamWedsHiba</p>
+    </footer>
+  </main>
+
+  <script src="assets/js/lenis.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
