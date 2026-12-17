@@ -51,6 +51,8 @@
 
   <button class="music" id="musicBtn" type="button" aria-label="Play music" aria-pressed="false">
     <span class="music__bars"><i></i><i></i><i></i><i></i></span>
+    <svg class="music__note" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
+    <span class="music__label" aria-hidden="true">Play music</span>
   </button>
   <audio id="bgm" src="assets/media/music.mp3" preload="none" loop></audio>
 
@@ -63,9 +65,9 @@
         <p class="bism h-in" lang="ar" dir="rtl" style="--d:.1s">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
         <p class="kicker h-in" style="--d:.35s">Together for a new beginning</p>
         <h1 class="hero__names">
-          <span class="script write" style="--d:.6s">Inzamam</span>
+          <span class="script appear" style="--d:.6s">Inzamam</span>
           <span class="amp h-in" style="--d:1.3s">&amp;</span>
-          <span class="script write" style="--d:1.5s">Fathima Hiba</span>
+          <span class="script appear" style="--d:1.5s">Fathima Hiba</span>
         </h1>
         <div class="hero__date h-in" style="--d:2.1s">
           <span>Saturday</span><i></i><span>02 · 01 · 2027</span><i></i><span>Areekode</span>
@@ -113,12 +115,12 @@
 
         <p class="lead reveal">With great pleasure we invite you to share in the happiness<br class="br-d" /> of the wedding ceremony of our son</p>
 
-        <h2 class="person reveal"><span class="script write-s">Inzamam K</span></h2>
+        <h2 class="person reveal"><span class="script appear-s">Inzamam K</span></h2>
         <p class="grand reveal">Grand S/o K A Jabbar Master (lt), Ayishabeevi P K &amp;<br class="br-d" /> T K Veerasha Haji (lt), Safiya K C.</p>
 
         <p class="with reveal"><i></i>WITH<i></i></p>
 
-        <h2 class="person reveal"><span class="script write-s">Fathima Hiba M T</span></h2>
+        <h2 class="person reveal"><span class="script appear-s">Fathima Hiba M T</span></h2>
         <p class="parents reveal">D/o Hamza M T &amp; Raheena K</p>
         <p class="place reveal">Mangarathodi H, Anakkayam</p>
         <p class="grand reveal">Grand D/o Mangarathodi Ummer Haji (lt), Kunhipathumma A K (lt) &amp;<br class="br-d" /> Karumannil Muhammad Haji (lt), Fathima K (lt).</p>
@@ -151,31 +153,43 @@
       </div>
     </section>
 
-    <!-- ============ FILM ============ -->
-    <section class="film" id="film">
-      <div class="film__text">
-        <p class="eyebrow reveal">The invitation</p>
-        <h2 class="title reveal">A little film, <em>for you</em></h2>
-        <p class="body reveal">Press play, turn the sound up, and share it with those you love.</p>
-      </div>
-      <div class="film__frame reveal">
-        <video id="filmVideo" src="assets/media/invitation.mp4" poster="assets/media/poster.jpg" playsinline preload="none" controls></video>
-        <button class="film__play" id="filmPlay" type="button" aria-label="Play the invitation film"><span></span></button>
-      </div>
-    </section>
-
     <!-- ============ VENUE ============ -->
     <section class="venue" id="venue">
-      <p class="eyebrow reveal">Venue</p>
+      <div class="pin reveal" aria-hidden="true">
+        <span class="pin__ring"></span><span class="pin__ring pin__ring--2"></span>
+        <svg class="pin__icon" viewBox="0 0 48 64">
+          <defs>
+            <linearGradient id="pinG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B7A4B"/><stop offset="1" stop-color="#173B22"/></linearGradient>
+            <linearGradient id="pinGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1D9A0"/><stop offset=".5" stop-color="#C99A4B"/><stop offset="1" stop-color="#E7C887"/></linearGradient>
+          </defs>
+          <path d="M24 62C24 62 4 38.5 4 23.5A20 20 0 0 1 44 23.5C44 38.5 24 62 24 62Z" fill="url(#pinG)" stroke="url(#pinGold)" stroke-width="2"/>
+          <circle cx="24" cy="23.5" r="10.5" fill="none" stroke="url(#pinGold)" stroke-width="1.4"/>
+          <path d="M24 16.5l1.9 4.6 4.9.4-3.7 3.2 1.1 4.8L24 27l-4.2 2.5 1.1-4.8-3.7-3.2 4.9-.4Z" fill="url(#pinGold)"/>
+        </svg>
+        <span class="pin__shadow"></span>
+      </div>
+      <p class="eyebrow reveal">The Venue</p>
       <h2 class="venue__name reveal">Sun City Auditorium</h2>
       <p class="venue__town reveal">Areekode · Malappuram · Kerala</p>
       <div class="map reveal">
-        <div class="map__ph" id="mapPh"><span>Sun City Auditorium, Areekode<br/>Loading map…</span></div>
+        <div class="map__ph" id="mapPh"><span>Loading map…</span></div>
         <iframe id="mapFrame" title="Map to Sun City Auditorium, Areekode" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
-      <div class="btnRow reveal">
-        <a class="btn" id="dirBtn" target="_blank" rel="noopener">Get Directions</a>
-        <a class="btn btn--ghost" id="mapBtn" target="_blank" rel="noopener">Open in Google Maps</a>
+      <div class="venueCard reveal">
+        <div class="venueCard__row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-7.6-7-13a7 7 0 0 1 14 0c0 5.4-7 13-7 13Z"/><circle cx="12" cy="9" r="2.6"/></svg>
+          <div><b>Sun City Auditorium</b><span>Areekode, Malappuram, Kerala</span></div>
+        </div>
+        <div class="venueCard__row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+          <div><b>Saturday, 02 January 2027</b><span>10:30 am – 3:00 pm</span></div>
+        </div>
+        <div class="btnRow">
+          <a class="btn" id="dirBtn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5l7.5 3 3 7.5Z"/></svg>Get Directions</a>
+          <a class="btn btn--ghost" id="mapBtn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Open in Maps</a>
+        </div>
       </div>
     </section>
 

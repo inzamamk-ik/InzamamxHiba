@@ -7,11 +7,11 @@ A static single-page site: plain HTML, CSS and JS. There's no build step, so it 
 index.html            ← the whole page
 vercel.json           ← caching settings for Vercel
 assets/css/style.css  ← design & animations
-assets/js/main.js     ← gate, music, countdown, map, calendar, petals (CONFIG block at top)
+assets/js/main.js     ← opening gate, music button, countdown, map, calendar, petals (CONFIG block at top)
 assets/js/lenis.min.js← smooth-scroll library (vendored, MIT)
 assets/fonts/         ← self-hosted fonts (Pinyon Script, Cormorant Garamond, Cinzel, Amiri — OFL)
 assets/img/           ← couple illustration, florals, favicon, link-preview image (og.jpg)
-assets/media/         ← invitation film (compressed), poster, background music
+assets/media/music.mp3 ← background music ("Under the Silk Canopy"), loops
 ```
 
 ## Preview on your computer (optional)
@@ -68,7 +68,7 @@ Any change you commit on GitHub (you can edit files right in the browser with th
 |---|---|
 | Date / time / venue / share message | `CONFIG` at the top of `assets/js/main.js` |
 | Text on the page (names, family, wishes) | `index.html` |
-| Background music | replace `assets/media/music.mp3` (same file name). The current one is the 11-second audio from your video, looped; a longer instrumental will sound better. |
+| Background music | replace `assets/media/music.mp3` (keep the same file name). Music is **off by default**; guests turn it on with the ♪ button. Playback volume is set by `fadeTo(0.32` in `main.js`. |
 | Colors | the `:root` variables at the top of `assets/css/style.css` |
 
 ## About the URL

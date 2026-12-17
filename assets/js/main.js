@@ -35,7 +35,7 @@ const CONFIG = {
   function playMusic() {
     wantMusic = true;
     bgm.volume = 0;
-    bgm.play().then(() => { fadeTo(0.55); setMusicUI(true); }).catch(() => setMusicUI(false));
+    bgm.play().then(() => { fadeTo(0.32, 1800); setMusicUI(true); }).catch(() => setMusicUI(false));
   }
   function stopMusic(remember = true) {
     if (remember) wantMusic = false;
@@ -47,7 +47,7 @@ const CONFIG = {
     musicBtn.setAttribute("aria-pressed", on);
     musicBtn.setAttribute("aria-label", on ? "Pause music" : "Play music");
   }
-  musicBtn.addEventListener("click", () => (bgm.paused ? playMusic() : stopMusic()));
+  musicBtn.addEventListener("click", () => { musicBtn.classList.remove("is-hint"); bgm.paused ? playMusic() : stopMusic(); });
 
   /* ---------------- SMOOTH SCROLL ---------------- */
   let lenis = null;
@@ -75,8 +75,8 @@ const CONFIG = {
     body.classList.add("opened");
     body.classList.remove("is-locked");
     window.scrollTo(0, 0);
-    playMusic();
-    musicBtn.classList.add("is-ready");
+    // music stays off until the guest taps the music button
+    musicBtn.classList.add("is-ready", "is-hint");
     if (!reduce) burst();
     initSmooth();
     startFx();
@@ -178,19 +178,6 @@ const CONFIG = {
     mapIO.disconnect();
   }, { rootMargin: "600px 0px" });
   mapIO.observe(mapFrame);
-
-  /* ---------------- FILM ---------------- */
-  const film = $("#film"), video = $("#filmVideo");
-  let musicBeforeFilm = false;
-  $("#filmPlay").addEventListener("click", () => { video.play(); });
-  video.addEventListener("play", () => {
-    film.classList.add("is-playing");
-    musicBeforeFilm = wantMusic && !bgm.paused;
-    if (!bgm.paused) stopMusic(false);
-  });
-  const resume = () => { if (musicBeforeFilm && wantMusic) playMusic(); };
-  video.addEventListener("pause", resume);
-  video.addEventListener("ended", () => { film.classList.remove("is-playing"); resume(); });
 
   /* ---------------- SHARE ---------------- */
   $("#shareBtn").href = `https://wa.me/?text=${encodeURIComponent(CONFIG.shareText + "\n" + location.origin + location.pathname)}`;
